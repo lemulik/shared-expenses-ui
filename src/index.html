@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Общие расходы</title><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>Общие расходы</h1>
+<form id="connection"><label>Адрес сервера<input id="address" placeholder="localhost:8000" required></label><button>Подключиться</button></form>
+<p id="status" role="status"></p>
+<section><h2>Добавить расход</h2><form id="purchase">
+<label>За что заплатили<input name="title" maxlength="120" required></label>
+<label>Сумма, ₽<input name="amount" inputmode="decimal" placeholder="1250,50" required></label>
+<label>Кто оплатил<input name="payer" maxlength="60" required></label>
+<label>Участники через запятую<input name="members" placeholder="Анна, Иван, Олег" required></label>
+<button id="save" disabled>Добавить</button></form></section>
+<section><h2>Кто кому переводит</h2><ul id="transfers"></ul></section>
+<section><h2>Баланс участников</h2><ul id="balances"></ul></section>
+<section><h2>Расходы</h2><ul id="expenses"></ul></section></main>
+<script type="module" src="app.js"></script></body></html>
